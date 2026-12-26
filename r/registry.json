@@ -1,0 +1,139 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "onnode-ui",
+  "homepage": "https://github.com/sicmy/OnNode-UI",
+  "items": [
+    {
+      "name": "search-screen",
+      "type": "registry:block",
+      "title": "조회 화면",
+      "description": "조건을 넣어 목록을 찾는 화면. 조건 + 목록(정렬 · 여러 행 선택) + 페이지 이동.",
+      "dependencies": [
+        "@onnode/ui-react",
+        "@onnode/ui-tokens"
+      ],
+      "files": [
+        {
+          "path": "blocks/search-screen/search-screen.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "blocks/search-screen/search-screen.data.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "blocks/search-screen/search-screen.module.css",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "export": "SearchScreen",
+        "spec": "docs/specs/blocks/SearchScreen.md"
+      }
+    },
+    {
+      "name": "edit-dialog",
+      "type": "registry:block",
+      "title": "등록 · 수정 창",
+      "description": "한 건을 넣거나 고치는 창. 필수 검증, 저장 중 표시, 저장하지 않고 닫을 때 되묻기.",
+      "dependencies": [
+        "@onnode/ui-react",
+        "@onnode/ui-tokens"
+      ],
+      "files": [
+        {
+          "path": "blocks/edit-dialog/edit-dialog.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "blocks/edit-dialog/edit-dialog.data.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "blocks/edit-dialog/edit-dialog.module.css",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "export": "EditDialog",
+        "spec": "docs/specs/blocks/EditDialog.md"
+      }
+    },
+    {
+      "name": "login",
+      "type": "registry:block",
+      "title": "로그인",
+      "description": "아이디 · 비밀번호로 들어가는 화면. 빈 칸 검증, 로그인 중 표시, 실패 알림.",
+      "dependencies": [
+        "@onnode/ui-react",
+        "@onnode/ui-tokens"
+      ],
+      "files": [
+        {
+          "path": "blocks/login/login.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "blocks/login/login.module.css",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "export": "Login",
+        "spec": "docs/specs/blocks/Login.md"
+      }
+    },
+    {
+      "name": "app-frame",
+      "type": "registry:block",
+      "title": "바깥 틀",
+      "description": "업무 시스템의 바깥 틀. 머리 줄(시스템 이름 · 사용자 · 로그아웃) + 접는 옆 메뉴(트리) + 본문.",
+      "dependencies": [
+        "@onnode/ui-react",
+        "@onnode/ui-tokens"
+      ],
+      "files": [
+        {
+          "path": "blocks/app-frame/app-frame.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "blocks/app-frame/app-frame.module.css",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "export": "AppFrame",
+        "spec": "docs/specs/blocks/AppFrame.md"
+      }
+    },
+    {
+      "name": "user-management",
+      "type": "registry:block",
+      "title": "사용자 관리",
+      "description": "목록에서 한 건을 골라 옆에서 고치는 화면. 조건 + 목록(상태 배지) + 상세(가입정보 · 이력 탭), 조건부 필수 검증, 저장 알림.",
+      "dependencies": [
+        "@onnode/ui-react",
+        "@onnode/ui-tokens"
+      ],
+      "files": [
+        {
+          "path": "blocks/user-management/user-management.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "blocks/user-management/user-management.data.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "blocks/user-management/user-management.module.css",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "export": "UserManagement",
+        "spec": "docs/specs/blocks/UserManagement.md"
+      }
+    }
+  ]
+}
